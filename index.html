@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="maincontainer">
+        <div class="toggle-switch">
+            <div class="toggle-circle"></div>
+        </div>
+        <div class="tabcontainer">
+            <div class="tab active" id="clock">Clock</div>
+            <div class="tab" id="alarm">Alarm</div>
+            <div class="tab" id="stopwatch">Stopwatch</div>
+            <div class="tab" id="timer">Timer</div>
+        </div>
+        <div class="display">
+            <div class="dispcontent active" id="clockcontent">
+                <div class="time">00:00:00</div>
+                <div class="date">Sunday, Jan 04, 2026</div>
+            </div>
+            <div class="dispcontent" id="alarmcontent">
+                <div class="alarminputs">
+                    <input type="number" class="eachalarminput" id="alarmhour" min="1" max="12" value="12">
+                    <span>:</span>
+                    <input type="number" class="eachalarminput" id="alarmmin" min="0" max="59" value="0">
+                    <select name="AMPM" id="ampm" class="alarmperiod">
+                        <option value="AM">AM</option>
+                        <option value="PM">PM</option>
+                    </select>
+                </div>
+                <div class="alarmbuttons">
+                    <button class="alarmbtn setbtn">Set Alarm</button>
+                    <button class="alarmbtn clearbtn">Clear Alarm</button>
+                </div>
+                <div id="alarmdisp" class="alarmmessage"></div>
+            </div>
+            <div class="dispcontent" id="stopwatchcontent">
+                <div id="stopwatchdisp">00:00:00</div>
+            </div>
+            <div class="dispcontent" id="timercontent">
+                <div class="timerinputs">
+                    <input type="number" class="eachtimerinput" id="hourinput" min="0" max="23" value="0">
+                    <span>:</span>
+                    <input type="number" class="eachtimerinput" id="mininput" min="0" max="59" value="0">
+                    <span>:</span>
+                    <input type="number" class="eachtimerinput" id="secinput" min="0" max="59" value="0">
+                </div>
+                <div id="timerdisp">00:00:00</div>
+            </div>
+        </div>
+        <div class="buttons">
+            <button class="btn btn-green">Start</button>
+            <button class="btn btn-red">Stop</button>
+            <button class="btn btn-blue">Reset</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
